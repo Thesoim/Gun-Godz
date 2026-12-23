@@ -6,7 +6,7 @@
 
 # Gun Godz — Android Port
 
-### لعبة Gun Godz الأصلية من Vlambeer تعمل الآن على أندرويد بالمشغل الأصلي وبأزرار لمس كاملة
+### The original Vlambeer FPS now running natively on Android with the original runner and full touch controls
 
 [![Android](https://img.shields.io/badge/Android-5.0%2B%20API%2021%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](#)
 [![Version](https://img.shields.io/badge/Version-1.0.7-gold?style=for-the-badge)](#)
@@ -16,11 +16,11 @@
 
 </div>
 
-## نبذة عن اللعبة
+## About the Game
 
-Gun Godz هي لعبة تصويب من منظور الشخص الأول السريعة والعنيفة من تطوير Vlambeer وتدور أحداثها داخل معبد ملعون مليء بالمخلوقات والحشرات والأعداء الذين يحرسون تمثال إله يحمل بندقية وتهبط في اللعبة مستوى بعد مستوى عبر ممرات مظلمة وغرف قاتلة مستخدماً المسدسات والبنادق والسكين بينما يدفعك كل قتال إلى الأعمق حتى المواجهة الأخيرة أمام الإله وتعمل هذه النسخة على أندرويد ببيانات اللعبة الأصلية وبمشغل YoYo Games الأصلي نفسه لذلك تبقى الرسوم والموسيقى وأسلوب اللعب كما صممها المبدعون الأصليون بالضبط بدون أي تغيير في المحتوى
+Gun Godz is the fast and brutal first person shooter from Vlambeer set inside a cursed temple filled with cultists and monsters guarding an ancient statue of a god holding a gun and you descend level by level through dark corridors and deadly rooms using pistols and rifles and a knife while every fight pushes you deeper toward the final confrontation with the god and this Android port runs the original game data with the original YoYo Games runner so the graphics and the music and the gameplay stay exactly as the original creators intended with no change to the game content
 
-## لقطات من داخل اللعبة
+## Screenshots
 
 <div align="center">
 <img src="assets/images/screenshot-1.png" width="800" alt="Gun Godz gameplay corridor">
@@ -30,42 +30,42 @@ Gun Godz هي لعبة تصويب من منظور الشخص الأول السر
 <img src="assets/images/screenshot-3.png" width="800" alt="Gun Godz combat">
 </div>
 
-## مميزات نسخة أندرويد
+## Android Port Features
 
-- بناء أندرويد أصلي يعمل بالمشغل الأصلي libyoyo.so وبملف game.droid الأصلي وبكل الموسيقى الأصلية بدون محاكي وبدون غلاف خارجي
-- تحكم لمس كامل بعصا حركة عائمة على اليسار وتوجيه بالسحب على اليمين بأسلوب ألعاب الهواتف الحديثة
-- أربعة أزرار أسلحة مخصصة مطابقة لمفاتيح اللعبة من 1 إلى 4 بالإضافة إلى زر إطلاق النار وزر السكين وزر الإيقاف المؤقت
-- دعم اللمس المتعدد الكامل لتتحرك وتوجه وتطلق النار في نفس الوقت بدون أي تعارض بين الأصابع
-- دعم يد التحكم السلكية واللاسلكية مع مسارات إدخال منفصلة تماماً بين اللمس واليد ولوحة المفاتيح
-- شاشة إعدادات كاملة لضبط حد الإطارات ودقة العرض وشفافية الأزرار وحجمها والاهتزاز مع حفظ كل اختيار تلقائياً
-- سرعة لعبة صحيحة وثابتة عند 60 إطاراً على الشاشات ذات التردد 90 و120 هرتز بدون تسريع وبدون تمدد للصورة وبدون قص لواجهة الصحة والذخيرة
-- قائمة رئيسية بطبقة احترافية فيها زر الإعدادات وزر حقوق النقل ورابط مباشر لقناة التيليغرام الخاصة بالناقل
+- Native Android build running the original libyoyo.so runner with the original game.droid data and all original music with no emulator and no wrapper
+- Full touch controls with a floating movement stick on the left side and drag to look aiming on the right side in a modern mobile shooter style
+- Four dedicated weapon buttons matching the in game weapon keys from 1 to 4 plus a fire button and a knife button and a pause button
+- Full multi touch support so you can move and aim and shoot at the same time with no conflict between your fingers
+- Full gamepad support for wired and Bluetooth controllers with completely separate input paths for touch and gamepad and keyboard
+- Complete settings screen for frame rate limit and render resolution and touch opacity and button size and vibration with every choice saved automatically
+- Correct and stable game speed locked at 60 FPS on 90 Hz and 120 Hz screens with no speed up and no stretched image and no cropped health and ammo HUD
+- Professional main menu overlay with a Settings button and a Port Credits button and a direct link to the porter Telegram channel
 
-## طريقة التحكم
+## Controls
 
-| الإجراء | اللمس | يد التحكم | لوحة المفاتيح |
+| Action | Touch | Gamepad | Keyboard |
 |---|---|---|---|
-| الحركة | عصا يسار عائمة | العصا اليسرى أو أزرار الاتجاهات | مفاتيح WASD |
-| التوجيه | السحب على الجهة اليمنى من الشاشة | العصا اليمنى | الفأرة |
-| إطلاق النار | زر الطلقة | زر A أو R1 أو R2 أو RT | الزر الأيسر للفأرة |
-| السكين | زر السكين | زر B أو L1 أو L2 أو LT | مسافة |
-| الأسلحة من 1 إلى 4 | أزرار الأسلحة الأربعة | زرا X وY | الأرقام من 1 إلى 4 |
-| إيقاف وعودة | زر الإيقاف المؤقت | Start وSelect | Esc |
+| Move | Left floating stick | Left stick or D Pad | WASD keys |
+| Look | Drag on the right side of the screen | Right stick | Mouse |
+| Shoot | Cartridge button | A or R1 or R2 or RT | Left mouse button |
+| Knife | Knife button | B or L1 or L2 or LT | Space |
+| Weapons 1 to 4 | Four weapon buttons | X and Y buttons | Number keys 1 to 4 |
+| Pause and Back | Pause button | Start and Select | Esc |
 
-## طريقة التثبيت
+## Installation
 
-1. حمّل أحدث ملف APK من قسم الإصدارات في هذا المستودع
-2. اسمح بالتثبيت من مصادر غير معروفة إذا طلب منك الجهاز ذلك
-3. ثبّت الملف ثم شغّل لعبة Gun Godz من قائمة التطبيقات
-4. العب بالوضع الأفقي للحصول على أفضل تجربة ممكنة
+1. Download the latest APK from the Releases section of this repository
+2. Allow installation from unknown sources if your device asks for it
+3. Install the APK and launch Gun Godz from your app drawer
+4. Play in landscape orientation for the best possible experience
 
-## متطلبات التشغيل
+## Requirements
 
-- أندرويد 5.0 أو أحدث بإصدار API رقم 21 فأعلى
-- معالج ARM64 أو ARMv7 مع دعم OpenGL ES 2.0
-- مساحة خالية تقارب 50 ميغابايت لحجم التطبيق وبياناته
+- Android 5.0 or newer with API 21 or higher
+- ARM64 or ARMv7 processor with OpenGL ES 2.0 support
+- Around 50 MB of free storage space for the app and its data
 
-## البناء من السورس
+## Build from Source
 
 ```bash
 git clone https://github.com/Thesoim/Gun-Godz.git
@@ -73,31 +73,31 @@ cd Gun-Godz
 ./gradlew assembleDebug
 ```
 
-سيتم إنشاء ملف التصحيح في المسار app/build/outputs/apk/debug/app-debug.apk وملف الإصدار النهائي في المسار app/build/outputs/apk/release/app-release.apk ويمكنك أيضاً فتح المشروع مباشرة في Android Studio إصدار Hedgehog فأعلى
+The debug APK will be created at app/build/outputs/apk/debug/app-debug.apk and the release APK will be created at app/build/outputs/apk/release/app-release.apk and you can also open the project directly in Android Studio Hedgehog or newer
 
-## هيكل المشروع
+## Project Structure
 
-| المسار | الوصف |
+| Path | Description |
 |---|---|
-| `app/src/main/java/thesoim/gungodz/` | مضيف أندرويد وأزرار اللمس والإعدادات وإدخال يد التحكم |
-| `app/src/main/java/com/yoyogames/runner/` | الجسر البرمجي الذي يتطلبه المشغل الأصلي |
-| `app/src/main/assets/` | بيانات اللعبة الأصلية game.droid وكل مقاطع الموسيقى |
-| `app/src/main/jniLibs/` | مكتبات المشغل الأصلي لمعماريتي arm64-v8a وarmeabi-v7a |
-| `docs/PORTING_REPORT.md` | تقرير النقل الكامل بكل المراجعات والقيود المعروفة |
-| `docs/tests/` | اختبارات التحكم باللمس والكاميرا |
-| `assets/images/` | الغلاف ولقطات اللعبة المستخدمة في هذه الصفحة |
-| `assets/branding/` | بانر المستودع الاحترافي بصيغة SVG |
+| `app/src/main/java/thesoim/gungodz/` | Android host with touch controls and settings and gamepad input |
+| `app/src/main/java/com/yoyogames/runner/` | Java bridge required by the original runner library |
+| `app/src/main/assets/` | Original game data game.droid and all music tracks |
+| `app/src/main/jniLibs/` | Original runner libraries for arm64-v8a and armeabi-v7a |
+| `docs/PORTING_REPORT.md` | Full porting report with every revision and known limitation |
+| `docs/tests/` | Touch and camera control tests |
+| `assets/images/` | Cover art and gameplay screenshots used on this page |
+| `assets/branding/` | Professional repository banner in SVG format |
 
-## ملاحظات تقنية
+## Technical Notes
 
-هذا النقل ليس محاكياً وليس غلافاً خارجياً فالمشغل الأصلي GameMaker Studio 1.4 وبيانات اللعبة مستخدمة كما هي داخل تطبيق أندرويد أصلي حقيقي مع مضيف جافا مبني من الصفر وتم استخراج أسماء وتواقيع كل دوال المشغل وعددها 72 دالة مباشرة من الملف الثنائي للمشغل نفسه بدون أي تخمين وتم فك ترميز القوام المفقودة بصيغة ASTC وإعادة بنائها داخل ملف اللعبة لتظهر الرسوم الحقيقية بدلاً من الكتل الملونة المؤقتة وتم تتبع خلل دوران الكاميرا على أجهزة اللمس إلى دالة ضبط الفأرة الفارغة في مشغل أندرويد وتم إصلاحه بمحول توجيه مخصص يبقي الكاميرا ثابتة تماماً عندما لا تلمس الشاشة
+This port is not an emulator and it is not a wrapper because the original GameMaker Studio 1.4 runner and the original game data are used exactly as they are inside a real native Android application with a Java host built completely from scratch and all 72 runner callback names and signatures were recovered directly from the runner binary with no guessing and the missing ASTC textures from the original package were fully decoded and rebuilt into the game data so the game renders with its real pixel art instead of placeholder colored blocks and the camera spinning bug on touch devices was traced to the empty Android mouse set function in the runner and fixed with a dedicated look mapper that keeps the camera perfectly still when you are not touching the screen
 
-## الحقوق
+## Credits
 
-- اللعبة الأصلية Gun Godz من تطوير Vlambeer وتقديم Vlambeer وVenus Patrol
-- نقل أندرويد بواسطة The Soim
-- قناة التيليغرام https://t.me/thesoim
+- Original game Gun Godz by Vlambeer presented by Vlambeer and Venus Patrol
+- Android port by The Soim
+- Telegram channel https://t.me/thesoim
 
-## الترخيص
+## License
 
-بيانات لعبة Gun Godz الأصلية ومكتبات المشغل ملك لأصحابها الشرعيين وتوجد هنا لغرض حفظ هذا النقل غير التجاري فقط ورسالة إذن التوزيع من Vlambeer محفوظة في ملف docs/LICENSE.GUNGODZ.txt وإشعارات تراخيص LLVM libc++ وgmloader موجودة أيضاً في مجلد docs وندعوك لدعم المبدعين الأصليين بشراء اللعبة على Steam
+The original Gun Godz game data and runner libraries belong to their rightful owners and they are included here only for preservation of this non commercial fan port and the distribution permission letter from Vlambeer is preserved in docs/LICENSE.GUNGODZ.txt and the LLVM libc++ and gmloader license notices are also kept in the docs folder and please support the original creators by owning Gun Godz on Steam
