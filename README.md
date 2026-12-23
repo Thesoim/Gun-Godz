@@ -14,6 +14,12 @@
 [![Original Game](https://img.shields.io/badge/Original-Vlambeer-red?style=for-the-badge)](#)
 [![Port By](https://img.shields.io/badge/Port%20By-The%20Soim-orange?style=for-the-badge)](https://t.me/thesoim)
 
+[![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](#)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](#)
+[![GML](https://img.shields.io/badge/GML-GameMaker%20Language-black?style=for-the-badge)](#)
+[![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)](#)
+[![JNI](https://img.shields.io/badge/JNI-Native%20Interface-blue?style=for-the-badge)](#)
+
 </div>
 
 ## About the Game
@@ -74,6 +80,29 @@ cd Gun-Godz
 ```
 
 The debug APK will be created at app/build/outputs/apk/debug/app-debug.apk and the release APK will be created at app/build/outputs/apk/release/app-release.apk and you can also open the project directly in Android Studio Hedgehog or newer
+
+## Programming Languages and Technologies
+
+<div align="center">
+
+[![Java](https://img.shields.io/badge/Java%208-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](#)
+[![Python](https://img.shields.io/badge/Python%203-3776AB?style=for-the-badge&logo=python&logoColor=white)](#)
+[![GML](https://img.shields.io/badge/GML-GameMaker%20Language-black?style=for-the-badge)](#)
+[![Gradle](https://img.shields.io/badge/Gradle%208.7-02303A?style=for-the-badge&logo=gradle&logoColor=white)](#)
+[![XML](https://img.shields.io/badge/XML-Android%20Resources-green?style=for-the-badge)](#)
+[![JNI](https://img.shields.io/badge/JNI%20%2F%20NDK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](#)
+
+</div>
+
+| Language | Role in This Project |
+|---|---|
+| **Java 8** | The main Android application language with 16 source files and around 1955 lines covering the activity and the touch controls and the settings screen and the gamepad input and the menu overlay and the pixel interface |
+| **Python 3** | Porting and research tools with three scripts for ASTC texture decoding and GameMaker bytecode analysis and ARM64 disassembly used to rebuild the original game data |
+| **GML** | The original GameMaker Language of Gun Godz recovered from the game bytecode and analyzed to understand the camera movement and the weapon keys and the menu flow |
+| **Gradle** | Android build system with the Gradle 8.7 wrapper and the Android Gradle Plugin 8.5.2 for building the debug and release APK files |
+| **XML** | Android manifest and resource files for permissions and landscape orientation and styles and launcher icons |
+| **JNI and Native C** | The Java Native Interface bridge between Java and the original arm64-v8a and armeabi-v7a runner libraries libyoyo.so and libc++_shared.so |
+| **OpenGL ES** | Graphics API used by the Android surface with ES 3.0 support and an ES 2.0 fallback for the original game rendering |
 
 ## Project Structure
 
