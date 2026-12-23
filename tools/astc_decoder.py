@@ -1,3 +1,5 @@
+# Gun Godz Android Port - ASTC texture decoder tool
+# Decodes ASTC 4x4 texture blocks from the original PVR containers
 """Minimal ASTC LDR 4x4 decoder (2D, 8-bit output). Written from the ASTC spec; validated by self-tests + visual check."""
 import struct
 LEVELS=[2,3,4,5,6,8,10,12,16,20,24,32,40,48,64,80,96,128,160,192,256]

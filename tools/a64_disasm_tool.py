@@ -1,3 +1,5 @@
+# Gun Godz Android Port - ARM64 disassembly helper tool
+# Used to recover runner callback signatures from libyoyo.so
 import struct,sys
 def load(path):
     d=open(path,'rb').read()

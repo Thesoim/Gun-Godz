@@ -1,3 +1,5 @@
+# Gun Godz Android Port - GameMaker bytecode analysis tool
+# Used to inspect the original GML bytecode inside game.droid
 import struct
 class GM:
     def __init__(s,path):
