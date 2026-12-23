@@ -52,17 +52,17 @@ Open `GunGodz-Android` in Android Studio (Hedgehog+) or run `gradle wrapper && .
 (gradle-wrapper.jar is not included: no network here).
 
 ## Revision 4 - rendering and controls
-- **Textures restored:** a from-scratch ASTC LDR decoder (tools/astc_decoder.py) converted all 825 `.pvr` files (322,545 blocks, 0 undecodable;
+- **Textures restored:** a from-scratch ASTC LDR decoder (scripts/astc_decoder.py) converted all 825 `.pvr` files (322,545 blocks, 0 undecodable;
   13 void-extent blocks are genuinely magenta in the source data) to PNG, and `assets/game.droid` was rebuilt with those PNGs in the TXTR chunk
   (chunk table, FORM size and all 99 AUDO pointers re-based and re-verified). The original PNGs are not available, so pixels are the
   ASTC-compressed versions the PortMaster build used. Not yet run on a device.
 - **Touch controls redesigned** (controls only; game menus untouched). Only real game functions: move (WASD), shoot (cartridge icon),
   shank (knife, Space), previous/next weapon (pistol + chevron, Q/E), pause (Esc). Aiming = touching the free screen area.
   Per-button position (drag), size (SIZE -/+ in edit mode), visibility (Settings switches), global opacity and size, all persisted.
-- Tools used: tools/a64_disasm_tool.py, tools/astc_decoder.py.
+- Tools used: scripts/a64_disasm_tool.py, scripts/astc_decoder.py.
 
 ## Revision 5 - menus, input, settings
-Root causes found by decompiling the game's GML bytecode (tools/gm_bytecode_tool.py) and libyoyo.so's input code:
+Root causes found by decompiling the game's GML bytecode (scripts/gm_bytecode_tool.py) and libyoyo.so's input code:
 - **Back / keys did nothing.** libyoyo's Android key handler (IO_UpdateM) takes the GameMaker virtual-key from the *unicode* argument of
   `KeyEvent` for ordinary keys (letters must be upper-case ASCII), maps Android BACK to vk_backspace, and needs keycode 109 for Enter.
   Earlier builds passed unicode = 0, so Esc/W/A/S/D/Q/E/Space never reached the game. `MainActivity.keyMap` now translates them.
