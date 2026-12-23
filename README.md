@@ -85,7 +85,7 @@ The debug APK will be created at app/build/outputs/apk/debug/app-debug.apk and t
 | `app/src/main/assets/` | Original game data game.droid and all music tracks |
 | `app/src/main/jniLibs/` | Original runner libraries for arm64-v8a and armeabi-v7a |
 | `docs/PORTING_REPORT.md` | Full porting report with every revision and known limitation |
-| `scripts/` | Python porting tools for ASTC decoding and bytecode and ARM64 analysis |
+| `astc_decoder.py` and `gm_bytecode_tool.py` and `a64_disasm_tool.py` | Python porting tools for ASTC decoding and bytecode and ARM64 analysis |
 | `docs/tests/` | Touch and camera control tests |
 | `assets/images/` | Cover art and gameplay screenshots used on this page |
 | `assets/branding/` | Professional repository banner in SVG format |
